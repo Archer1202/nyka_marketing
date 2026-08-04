@@ -1,15 +1,21 @@
-##Executive Summary
+# Resumen Ejecutivo
 
-This project evaluates the performance of Nykaa’s digital marketing campaigns using funnel metrics, commercial efficiency indicators, and statistical analysis. The study explores campaign performance across channels, campaign types, languages, and customer segments using metrics such as impressions, clicks, leads, conversions, revenue, CAC, ROI, and engagement.
+Este proyecto evalúa el desempeño de las campañas de marketing digital de Nykaa mediante métricas del embudo de conversión, indicadores de eficiencia comercial y análisis estadístico. El estudio analiza el rendimiento de las campañas a través de distintos canales, tipos de campaña, idiomas y segmentos de clientes, utilizando métricas como impresiones, clics, leads, conversiones, ingresos, CAC (Costo de Adquisición de Clientes), ROI (Retorno sobre la Inversión) y nivel de interacción (*engagement*).
 
-##Key Findings
-Average differences between marketing channels should be interpreted cautiously, as the statistical tests performed did not identify significant differences across channels.
-Funnel analysis revealed that the main optimization opportunity lies in the click-to-lead stage, where the conversion rate is comparatively lower.
-Certain customer segments and campaign types demonstrated a stronger balance between ROI, CAC, and conversion performance. Overall, Instagram stood out as one of the top-performing channels.
-The predictive model can estimate whether a campaign is likely to generate high ROI before scaling the budget. Results suggest that variables such as customer acquisition cost, clicks, and impressions have a strong influence on campaign performance.
-##Recommendations
-Prioritize decision-making based on ROI, CAC, and conversion rate rather than focusing only on total conversions.
-Optimize budget allocation by considering the interaction between channel, customer segment, language, and campaign type.
-Improve the click-to-lead stage through better landing pages, optimized forms, stronger campaign messaging, and clearer calls to action.
-Maintain controlled A/B testing experiments to validate improvements before increasing investment.
-Use the predictive model as a decision-support tool to identify campaigns with higher investment potential.
+# Hallazgos Principales
+
+Las diferencias promedio entre los canales de marketing deben interpretarse con cautela, ya que las pruebas estadísticas realizadas no identificaron diferencias significativas entre ellos.
+
+El análisis del embudo de conversión reveló que la principal oportunidad de optimización se encuentra en la etapa de clic a lead, donde la tasa de conversión es comparativamente más baja.
+
+Determinados segmentos de clientes y tipos de campaña demostraron un mejor equilibrio entre ROI, CAC y rendimiento de conversión. En términos generales, Instagram destacó como uno de los canales con mejor desempeño.
+
+El modelo predictivo permite estimar si una campaña tiene probabilidades de generar un ROI elevado antes de incrementar el presupuesto. Los resultados sugieren que variables como el costo de adquisición de clientes, la cantidad de clics y las impresiones ejercen una fuerte influencia sobre el desempeño de las campañas.
+
+# Recomendaciones
+
+* Priorizar la toma de decisiones basándose en el ROI, el CAC y la tasa de conversión, en lugar de enfocarse únicamente en el número total de conversiones.
+* Optimizar la asignación del presupuesto considerando la interacción entre el canal, el segmento de clientes, el idioma y el tipo de campaña.
+* Mejorar la etapa de clic a lead mediante páginas de destino (*landing pages*) más efectivas, formularios optimizados, mensajes de campaña más sólidos y llamados a la acción (CTA) más claros.
+* Mantener experimentos controlados de pruebas A/B para validar las mejoras antes de aumentar la inversión.
+* Utilizar el modelo predictivo como una herramienta de apoyo para la toma de decisiones, identificando las campañas con mayor potencial de inversión.
